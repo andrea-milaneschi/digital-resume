@@ -41,5 +41,4 @@ streamlit run app.py
 ## Contatti
 
 - 📧 andreamilaneschi95@gmail.com
-- 📱 +39 392 055 6481
 - 🔗 [GitHub](https://github.com/andrea-milaneschi)

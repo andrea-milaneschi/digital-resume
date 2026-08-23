@@ -76,7 +76,6 @@ st.markdown('''
   È il mestiere che voglio fare a tempo pieno.</div>
   <div class="contacts">📍 Terranuova Bracciolini (AR) — collegato ad Arezzo e Firenze &nbsp;·&nbsp;
   📧 <a href="mailto:andreamilaneschi95@gmail.com">andreamilaneschi95@gmail.com</a> &nbsp;·&nbsp;
-  📱 +39 392 055 6481 &nbsp;·&nbsp;
   🔗 <a href="https://github.com/andrea-milaneschi">github.com/andrea-milaneschi</a></div>
 </div>
 ''', unsafe_allow_html=True)
@@ -169,7 +168,8 @@ with c1:
       costruito la dashboard: KPI, marginalità per commessa e cliente, andamento a 12 mesi, scostamenti.
       Oggi supporta le decisioni della direzione.</div>
       <div class="stack">SQL · Python · Streamlit · Plotly
-      &nbsp;→&nbsp; <a href="https://github.com/andrea-milaneschi/Dashboard-demo">demo</a></div>
+      &nbsp;→&nbsp; <a href="https://dashboard-demo-csozbpyr5u6turrw2n2f6d.streamlit.app/"><b>prova la demo</b></a>
+      &nbsp;·&nbsp; <a href="https://github.com/andrea-milaneschi/Dashboard-demo">codice</a></div>
     </div>''', unsafe_allow_html=True)
 with c2:
     st.markdown('''<div class="card">
@@ -178,7 +178,8 @@ with c2:
       <div class="soluzione"><b>Soluzione:</b> ho ricostruito la logica di costo, standardizzato i costi e
       definito i target di margine a tutela della marginalità. Supporta quotazioni e studi di fattibilità.</div>
       <div class="stack">Full costing · costi standard · margine target
-      &nbsp;→&nbsp; <a href="https://github.com/andrea-milaneschi/costing-calculator-demo">demo</a></div>
+      &nbsp;→&nbsp; <a href="https://costing-calculator-demo-6v92mkcpn9sgevzeeagmr4.streamlit.app/"><b>prova la demo</b></a>
+      &nbsp;·&nbsp; <a href="https://github.com/andrea-milaneschi/costing-calculator-demo">codice</a></div>
     </div>''', unsafe_allow_html=True)
 
 c3, c4 = st.columns(2)
@@ -189,7 +190,8 @@ with c3:
       <div class="soluzione"><b>Soluzione:</b> registro digitale che traccia causa, azione e costo di ogni caso,
       quantifica il costo della non qualità e mostra su quali problemi conviene intervenire per primi.</div>
       <div class="stack">Node.js · Python · analisi di Pareto
-      &nbsp;→&nbsp; <a href="https://github.com/andrea-milaneschi/Non-conformit-demo">demo</a></div>
+      &nbsp;→&nbsp; <a href="https://non-conformit-demo-4uachnft6xqhumpwt4tpx6.streamlit.app/"><b>prova la demo</b></a>
+      &nbsp;·&nbsp; <a href="https://github.com/andrea-milaneschi/Non-conformit-demo">codice</a></div>
     </div>''', unsafe_allow_html=True)
 with c4:
     st.markdown('''<div class="card">
@@ -197,8 +199,7 @@ with c4:
       <div class="problema"><b>Problema:</b> cercare libri e fumetti per dinamiche di trama, non per genere.</div>
       <div class="soluzione"><b>Soluzione:</b> motore di ricerca a faccette con filtri in AND/NOT, database SQLite
       progettato da zero e pipeline dati con vincoli di licenza scritti nello schema. Un progetto di data design.</div>
-      <div class="stack">SQLite · Node.js · schema & query design
-      &nbsp;→&nbsp; <a href="https://github.com/andrea-milaneschi/Trope-Filter">codice</a></div>
+      <div class="stack">SQLite · Node.js · schema &amp; query design</div>
     </div>''', unsafe_allow_html=True)
 
 # ---------------------------------------------------------------
@@ -343,6 +344,6 @@ Per proposte di lavoro, discussioni su controllo di gestione, o qualsiasi domand
 st.divider()
 st.markdown('CV interattivo costruito con Streamlit — '
             '[codice](https://github.com/andrea-milaneschi/digital-resume) · '
-            'Demo: [dashboard direzionale](https://github.com/andrea-milaneschi/Dashboard-demo) · '
-            '[calcolatore costi](https://github.com/andrea-milaneschi/costing-calculator-demo) · '
-            '[registro qualità](https://github.com/andrea-milaneschi/Non-conformit-demo)')
+            'Demo live: [dashboard direzionale](https://dashboard-demo-csozbpyr5u6turrw2n2f6d.streamlit.app/) · '
+            '[calcolatore costi](https://costing-calculator-demo-6v92mkcpn9sgevzeeagmr4.streamlit.app/) · '
+            '[registro qualità](https://non-conformit-demo-4uachnft6xqhumpwt4tpx6.streamlit.app/)')
