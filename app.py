@@ -243,6 +243,22 @@ with c3:
     </div>''', unsafe_allow_html=True)
 with c4:
     st.markdown('''<div class="card">
+      ''' + preview('payroll', 'https://payroll-checks-demo-6fsarjw8uroq4wof87hgwc.streamlit.app/',
+                    'Anteprima dei controlli pre-elaborazione paghe') + '''
+      <h4>Controlli pre-elaborazione paghe <span class="badge badge-demo">DEMO</span></h4>
+      <div class="problema"><b>Problema:</b> un errore che finisce in busta paga non è una riga da
+      correggere: è un cedolino da rifare, un conguaglio, una spiegazione da dare.</div>
+      <div class="soluzione"><b>Soluzione:</b> sette controlli che girano <b>prima</b> che i cedolini
+      escano — anagrafiche duplicate, contratti scaduti, ore fuori scala, quadratura fra presenze e
+      cedolino. <b>Ogni controllo è una query SQL</b>, leggibile da chi conosce le paghe ma non Python.</div>
+      <div class="stack">SQLite · SQL · Python · Streamlit
+      &nbsp;→&nbsp; <a href="https://payroll-checks-demo-6fsarjw8uroq4wof87hgwc.streamlit.app/"><b>prova la demo</b></a>
+      &nbsp;·&nbsp; <a href="https://github.com/andrea-milaneschi/payroll-checks-demo">codice</a></div>
+    </div>''', unsafe_allow_html=True)
+
+c5, c6 = st.columns(2)
+with c5:
+    st.markdown('''<div class="card">
       <h4>Trope Filter <span class="badge badge-side">SIDE PROJECT</span></h4>
       <div class="problema"><b>Problema:</b> cercare libri e fumetti per dinamiche di trama, non per genere.</div>
       <div class="soluzione"><b>Soluzione:</b> motore di ricerca a faccette con filtri in AND/NOT, database SQLite
@@ -368,9 +384,43 @@ with col_s:
 # ---------------------------------------------------------------
 # Pubblicazioni & altro
 # ---------------------------------------------------------------
-st.markdown('<div class="section-h">Ricerca & altro</div>', unsafe_allow_html=True)
+st.markdown('<div class="section-h">Pubblicazioni scientifiche</div>', unsafe_allow_html=True)
+st.markdown('<p class="small-note">Coautore di tre articoli peer-reviewed in chimica farmaceutica, '
+            'durante il percorso di laboratorio e ricerca.</p>', unsafe_allow_html=True)
 st.markdown('''
-<div class="pub">Coautore di <b>tre pubblicazioni scientifiche peer-reviewed</b> in chimica farmaceutica (2019–2020).</div>
+<style>
+.paper {border-left: 3px solid #F46036; padding: 2px 0 2px 14px; margin-bottom: 13px;}
+.paper .t {font-weight: 700; color: #102A43; font-size: 0.97rem; line-height: 1.4;}
+.paper .a {color: #5A6B7B; font-size: 0.86rem; margin-top: 3px; line-height: 1.45;}
+.paper .r {color: #345995; font-size: 0.85rem; font-weight: 600; margin-top: 3px;}
+</style>
+<div class="paper">
+  <div class="t">Azidothymidine "Clicked" into 1,2,3-Triazoles: First Report on Carbonic
+  Anhydrase-Telomerase Dual-Hybrid Inhibitors</div>
+  <div class="a">Berrino E., Angeli A., Zhdanov D.D., Kiryukhina A.P., <b>Milaneschi A.</b>, De Luca A.,
+  Bozdag M., Carradori S., Selleri S., Bartolucci G., Peat T.S., Ferraroni M., Supuran C.T., Carta F.</div>
+  <div class="r">Journal of Medicinal Chemistry · 2020 · 63(13):7392–7409 ·
+  <a href="https://doi.org/10.1021/acs.jmedchem.0c00636">doi:10.1021/acs.jmedchem.0c00636</a></div>
+</div>
+<div class="paper">
+  <div class="t">Evaluation of Thio- and Seleno-Acetamides Bearing Benzenesulfonamide as Inhibitor of
+  Carbonic Anhydrases from Different Pathogenic Bacteria</div>
+  <div class="a">Angeli A., Pinteala M., Maier S.S., Simionescu B.C., <b>Milaneschi A.</b>, Abbas G.,
+  Del Prete S., Capasso C., Capperucci A., Tanini D., Carta F., Supuran C.T.</div>
+  <div class="r">International Journal of Molecular Sciences · 2020 · 21(2):598 ·
+  <a href="https://doi.org/10.3390/ijms21020598">doi:10.3390/ijms21020598</a></div>
+</div>
+<div class="paper">
+  <div class="t">Synthesis of thio- and seleno-acetamides bearing benzenesulfonamide as potent
+  inhibitors of human carbonic anhydrase II and XII</div>
+  <div class="a">Tanini D., Capperucci A., Scopelliti M., <b>Milaneschi A.</b>, Angeli A., Supuran C.T.</div>
+  <div class="r">Bioorganic Chemistry · 2019 · 89:102984 ·
+  <a href="https://doi.org/10.1016/j.bioorg.2019.102984">doi:10.1016/j.bioorg.2019.102984</a></div>
+</div>
+''', unsafe_allow_html=True)
+
+st.markdown('<div class="section-h">Altro</div>', unsafe_allow_html=True)
+st.markdown('''
 <div class="pub"><b>Side project:</b> videogioco tattico originale in sviluppo con Godot Engine — game loop,
 bilanciamento e architettura progettati da zero.</div>
 <div class="pub">Patente B, automunito. Residente in Valdarno, a circa 40 minuti da Arezzo e collegato a Firenze
