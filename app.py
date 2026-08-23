@@ -123,7 +123,6 @@ stats = [
     ('180.000+', 'righe analizzate ogni periodo'),
     ('Master 2026', 'Controllo di Gestione, 24ORE'),
     ('3', 'pubblicazioni scientifiche peer-reviewed'),
-    ('3', 'strumenti di controllo in uso'),
 ]
 cols = st.columns(len(stats))
 for c, (n, l) in zip(cols, stats):
