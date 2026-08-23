@@ -4,10 +4,34 @@ Analista dati & Controllo di gestione.
 Costruito con Streamlit. Dati reali dal CV; grafico "assaggio" con dati illustrativi.
 """
 
+import base64
+from pathlib import Path
+
 import streamlit as st
 import pandas as pd
 import numpy as np
 import plotly.graph_objects as go
+
+ASSETS = Path(__file__).parent / 'assets'
+
+
+@st.cache_data(show_spinner=False)
+def shot(nome):
+    """Anteprima della demo come data URI. Stringa vuota se il file non c'e'."""
+    p = ASSETS / f'{nome}.jpg'
+    if not p.exists():
+        return ''
+    return 'data:image/jpeg;base64,' + base64.b64encode(p.read_bytes()).decode()
+
+
+def preview(nome, url, alt):
+    """Blocco anteprima cliccabile da inserire in cima a una card."""
+    src = shot(nome)
+    if not src:
+        return ''
+    return (f'<a class="shot" href="{url}" target="_blank" rel="noopener">'
+            f'<img src="{src}" alt="{alt}" loading="lazy">'
+            f'<span class="shot-cta">Apri la demo &nbsp;&rarr;</span></a>')
 
 st.set_page_config(page_title='Andrea Milaneschi — Analista dati & Controllo di gestione',
                    page_icon='📊', layout='wide')
@@ -40,6 +64,17 @@ st.markdown('''
 .card {border-radius: 16px; padding: 18px 20px; border: 1px solid #E6EAF0; background: #FFFFFF;
        margin-bottom: 12px; box-shadow: 0 2px 8px rgba(20,35,60,0.04); height: 100%;}
 .card h4 {margin: 0 0 8px 0; color: #172033; font-size: 1.05rem;}
+.shot {display:block; position:relative; margin:-4px 0 14px 0; border-radius:11px;
+       overflow:hidden; border:1px solid #E1E7EF; background:#F7F9FC; line-height:0;
+       text-decoration:none; box-shadow:0 1px 4px rgba(20,35,60,0.05);}
+.shot img {width:100%; height:auto; display:block; transition:transform .35s ease;}
+.shot:hover img {transform:scale(1.035);}
+.shot-cta {position:absolute; left:0; right:0; bottom:0; padding:16px 12px 8px;
+           font-size:.78rem; font-weight:800; letter-spacing:.03em; color:#FFFFFF;
+           line-height:1.2; text-align:right; opacity:0; transition:opacity .25s ease;
+           background:linear-gradient(to top, rgba(16,42,67,.88), rgba(16,42,67,0));}
+.shot:hover .shot-cta, .shot:focus-visible .shot-cta {opacity:1;}
+.shot:focus-visible {outline:3px solid #F46036; outline-offset:2px;}
 .card .problema {color: #607080; font-size: 0.9rem; margin-bottom: 6px;}
 .card .soluzione {color: #334E68; font-size: 0.93rem; margin-bottom: 8px; line-height: 1.5;}
 .card .stack {color: #345995; font-size: 0.83rem; font-weight: 600;}
@@ -162,6 +197,8 @@ st.markdown('<p class="small-note">Nati di mia iniziativa, oggi in uso quotidian
 c1, c2 = st.columns(2)
 with c1:
     st.markdown('''<div class="card">
+      ''' + preview('dashboard', 'https://dashboard-demo-csozbpyr5u6turrw2n2f6d.streamlit.app/',
+                    'Anteprima della dashboard direzionale') + '''
       <h4>Dashboard direzionale <span class="badge">IN USO</span></h4>
       <div class="problema"><b>Problema:</b> oltre 180.000 righe nel gestionale, mai trasformate in una vista utile.</div>
       <div class="soluzione"><b>Soluzione:</b> ho esplorato lo schema del database da zero, scritto le query e
@@ -173,6 +210,8 @@ with c1:
     </div>''', unsafe_allow_html=True)
 with c2:
     st.markdown('''<div class="card">
+      ''' + preview('costing', 'https://costing-calculator-demo-6v92mkcpn9sgevzeeagmr4.streamlit.app/',
+                    'Anteprima del calcolatore di costi e marginalita') + '''
       <h4>Calcolatore di preventivazione <span class="badge">IN USO</span></h4>
       <div class="problema"><b>Problema:</b> quotazioni fatte a mano, lente e incoerenti tra loro.</div>
       <div class="soluzione"><b>Soluzione:</b> ho ricostruito la logica di costo, standardizzato i costi e
@@ -185,6 +224,8 @@ with c2:
 c3, c4 = st.columns(2)
 with c3:
     st.markdown('''<div class="card">
+      ''' + preview('qualita', 'https://non-conformit-demo-4uachnft6xqhumpwt4tpx6.streamlit.app/',
+                    'Anteprima del registro reclami e controlli dati') + '''
       <h4>Registro reclami e difetti <span class="badge">IN USO</span></h4>
       <div class="problema"><b>Problema:</b> reclami e difetti gestiti a memoria: nessuna statistica, nessun costo.</div>
       <div class="soluzione"><b>Soluzione:</b> registro digitale che traccia causa, azione e costo di ogni caso,
