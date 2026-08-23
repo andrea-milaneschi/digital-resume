@@ -22,6 +22,7 @@ Non è un template: è la dimostrazione diretta della cosa che racconta — cost
 | [costing-calculator-demo](https://github.com/andrea-milaneschi/costing-calculator-demo) | Controllo di gestione: CE a 5 margini, MDC/break-even, leva operativa, scostamenti, numero indice, preventivazione full-cost |
 | [Dashboard-demo](https://github.com/andrea-milaneschi/Dashboard-demo) | Dashboard direzionale: KPI, fatturato rolling 12 mesi, carico operativo, ordini, resi, efficienza materiali |
 | [Non-conformit-demo](https://github.com/andrea-milaneschi/Non-conformit-demo) | Registro reclami e controlli dati: Pareto delle cause, costo della non qualità, coerenza automatica tra fonti |
+| [payroll-checks-demo](https://github.com/andrea-milaneschi/payroll-checks-demo) | Controlli pre-elaborazione paghe: sette verifiche automatiche, ognuna una query SQL |
 
 ## Avvio
 
