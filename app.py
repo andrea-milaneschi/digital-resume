@@ -137,8 +137,10 @@ st.markdown('''
 Sono partito dal laboratorio e mi sono costruito, da autodidatta e sul campo, il mestiere del controllo di gestione.
 Non aspetto che i dati siano puliti e pronti: **estraggo dal gestionale, esploro lo schema, scrivo le query,
 costruisco l'analisi**. Il risultato non è un report che nessuno legge, ma strumenti in uso quotidiano che
-guidano quotazioni e decisioni della direzione. Il Master 24ORE mi sta dando la struttura formale — budget,
-forecast, principi contabili OIC e IAS/IFRS — a un percorso che avevo già iniziato dai numeri veri.
+guidano quotazioni e decisioni della direzione: **il report mensile alla direzione arrivava nella seconda
+settimana del mese, oggi è sul tavolo in due o tre giorni lavorativi**. Il Master 24ORE mi sta dando la
+struttura formale — budget, forecast, principi contabili OIC e IAS/IFRS — a un percorso che avevo già
+iniziato dai numeri veri.
 ''')
 
 # ---------------------------------------------------------------
@@ -200,10 +202,12 @@ with c1:
       ''' + preview('dashboard', 'https://dashboard-demo-csozbpyr5u6turrw2n2f6d.streamlit.app/',
                     'Anteprima della dashboard direzionale') + '''
       <h4>Dashboard direzionale <span class="badge">IN USO</span></h4>
-      <div class="problema"><b>Problema:</b> oltre 180.000 righe nel gestionale, mai trasformate in una vista utile.</div>
+      <div class="problema"><b>Problema:</b> oltre 180.000 righe nel gestionale, mai trasformate in una vista
+      utile. Il report mensile alla direzione arrivava nella seconda settimana del mese.</div>
       <div class="soluzione"><b>Soluzione:</b> ho esplorato lo schema del database da zero, scritto le query e
       costruito la dashboard: KPI, marginalità per commessa e cliente, andamento a 12 mesi, scostamenti.
-      Oggi supporta le decisioni della direzione.</div>
+      <b>Oggi il report è pronto in due o tre giorni lavorativi dall'inizio del mese</b>, e i numeri si guardano
+      quando servono, non quando sono pronti.</div>
       <div class="stack">SQL · Python · Streamlit · Plotly
       &nbsp;→&nbsp; <a href="https://dashboard-demo-csozbpyr5u6turrw2n2f6d.streamlit.app/"><b>prova la demo</b></a>
       &nbsp;·&nbsp; <a href="https://github.com/andrea-milaneschi/Dashboard-demo">codice</a></div>
@@ -213,9 +217,11 @@ with c2:
       ''' + preview('costing', 'https://costing-calculator-demo-6v92mkcpn9sgevzeeagmr4.streamlit.app/',
                     'Anteprima del calcolatore di costi e marginalita') + '''
       <h4>Calcolatore di preventivazione <span class="badge">IN USO</span></h4>
-      <div class="problema"><b>Problema:</b> quotazioni fatte a mano, lente e incoerenti tra loro.</div>
+      <div class="problema"><b>Problema:</b> le quotazioni si facevano a intuito. Nessuno sapeva quale margine
+      lasciasse davvero un prezzo, né sotto quale soglia si stava lavorando in perdita.</div>
       <div class="soluzione"><b>Soluzione:</b> ho ricostruito la logica di costo, standardizzato i costi e
-      definito i target di margine a tutela della marginalità. Supporta quotazioni e studi di fattibilità.</div>
+      definito i target di margine. <b>Il guadagno non è la velocità, è la precisione</b>: ogni preventivo
+      parte da un costo ricostruito e da un margine esplicito, non da una stima a occhio.</div>
       <div class="stack">Full costing · costi standard · margine target
       &nbsp;→&nbsp; <a href="https://costing-calculator-demo-6v92mkcpn9sgevzeeagmr4.streamlit.app/"><b>prova la demo</b></a>
       &nbsp;·&nbsp; <a href="https://github.com/andrea-milaneschi/costing-calculator-demo">codice</a></div>
@@ -227,9 +233,11 @@ with c3:
       ''' + preview('qualita', 'https://non-conformit-demo-4uachnft6xqhumpwt4tpx6.streamlit.app/',
                     'Anteprima del registro reclami e controlli dati') + '''
       <h4>Registro reclami e difetti <span class="badge">IN USO</span></h4>
-      <div class="problema"><b>Problema:</b> reclami e difetti gestiti a memoria: nessuna statistica, nessun costo.</div>
-      <div class="soluzione"><b>Soluzione:</b> registro digitale che traccia causa, azione e costo di ogni caso,
-      quantifica il costo della non qualità e mostra su quali problemi conviene intervenire per primi.</div>
+      <div class="problema"><b>Problema:</b> reclami e difetti gestiti a memoria: nessuna statistica, nessun costo.
+      Resi e riparazioni gratuite si concedevano senza sapere quanto pesassero.</div>
+      <div class="soluzione"><b>Soluzione:</b> registro digitale che traccia causa, azione e costo di ogni caso.
+      Non riduce i difetti da solo — <b>ma dice quanto costa ciascun cliente, e quindi con chi ha senso fare
+      politiche di reso e riparazione gratuita e con chi no</b>.</div>
       <div class="stack">Node.js · Python · analisi di Pareto
       &nbsp;→&nbsp; <a href="https://non-conformit-demo-4uachnft6xqhumpwt4tpx6.streamlit.app/"><b>prova la demo</b></a>
       &nbsp;·&nbsp; <a href="https://github.com/andrea-milaneschi/Non-conformit-demo">codice</a></div>
