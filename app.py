@@ -202,6 +202,55 @@ with c4:
     </div>''', unsafe_allow_html=True)
 
 # ---------------------------------------------------------------
+# Roadmap — a cosa sto lavorando
+# ---------------------------------------------------------------
+st.markdown('''
+<style>
+.rm-wrap {display:flex; flex-direction:column; gap:14px; margin-top:6px;}
+.rm-item {display:flex; gap:16px; align-items:flex-start;}
+.rm-rail {display:flex; flex-direction:column; align-items:center; flex:0 0 auto; padding-top:4px;}
+.rm-dot {width:13px; height:13px; border-radius:50%; flex:0 0 auto;}
+.rm-line {width:2px; flex:1 1 auto; min-height:34px; background:#D7DEE6; margin-top:4px;}
+.rm-body {flex:1 1 auto; padding-bottom:2px;}
+.rm-title {font-weight:800; color:#102A43; font-size:1.02rem;}
+.rm-when {display:inline-block; font-size:11px; font-weight:800; letter-spacing:.06em;
+          padding:3px 9px; border-radius:999px; margin-left:8px; vertical-align:2px;}
+.rm-desc {color:#42596F; font-size:.94rem; line-height:1.5; margin-top:3px;}
+</style>
+''', unsafe_allow_html=True)
+
+st.markdown('<div class="section-h">A cosa sto lavorando</div>', unsafe_allow_html=True)
+st.markdown('<p class="small-note">Gli strumenti sopra sono in uso. Questi sono i prossimi: dove sto portando '
+            'il sistema di controllo nei prossimi mesi.</p>', unsafe_allow_html=True)
+
+ROADMAP = [
+    ('#F46036', 'IN CORSO', '#FFF1EC', '#C23B12',
+     'Preventivatore 2027',
+     'Sto ribaltando tutti i costi aziendali del 2026 per ridistribuire i costi fissi di produzione sulle linee '
+     'di prodotto. Obiettivo: prezzi competitivi ma con il break-even di ogni linea sotto controllo. '
+     'Lo sto costruendo con il titolare e i commercialisti — prima la strategia di allocazione, poi lo strumento.'),
+    ('#345995', 'PROSSIMO', '#EAF0F8', '#1F4278',
+     'Dashboard su dati reali, in automatico',
+     'Oggi le estrazioni dal gestionale sono ancora un passaggio manuale. Il passo successivo è collegare la '
+     'dashboard direttamente alla sorgente, con i controlli di quadratura che girano prima della pubblicazione.'),
+    ('#5B7C99', 'ESPLORO', '#EEF2F6', '#3B5266',
+     'Forecast e budget per linea',
+     'Chiudere il cerchio: dal consuntivo al budget dell\'anno successivo, con scostamenti calcolati in automatico. '
+     'È la parte che sto studiando ora nel Master e che voglio portare in azienda.'),
+]
+
+html = '<div class="rm-wrap">'
+for i, (dot, when, bg, fg, titolo, desc) in enumerate(ROADMAP):
+    line = '<div class="rm-line"></div>' if i < len(ROADMAP) - 1 else ''
+    html += (f'<div class="rm-item"><div class="rm-rail">'
+             f'<div class="rm-dot" style="background:{dot};"></div>{line}</div>'
+             f'<div class="rm-body"><span class="rm-title">{titolo}</span>'
+             f'<span class="rm-when" style="background:{bg};color:{fg};">{when}</span>'
+             f'<div class="rm-desc">{desc}</div></div></div>')
+html += '</div>'
+st.markdown(html, unsafe_allow_html=True)
+
+# ---------------------------------------------------------------
 # Esperienza
 # ---------------------------------------------------------------
 st.markdown('<div class="section-h">Esperienza</div>', unsafe_allow_html=True)
