@@ -174,7 +174,7 @@ st.markdown('<p class="small-note">Il controllo di gestione è dove voglio andar
 b1, b2, b3 = st.columns(3)
 with b1:
     st.markdown('''<div class="area"><h4>🔬 Laboratorio & R&S</h4>
-    <p>Guido il laboratorio controllo qualità e R&S: garantisco la validità dei test, coordino un team di 3 persone
+    <p>Guido il laboratorio controllo qualità e R&S: garantisco la validità dei test, coordino un team di 4 persone
     e seguo gli audit dei clienti del settore lusso.</p></div>''', unsafe_allow_html=True)
 with b2:
     st.markdown('''<div class="area"><h4>✅ Qualità & non conformità</h4>
@@ -314,7 +314,7 @@ st.markdown('''
     <li>Ho ideato un calcolatore di preventivazione che standardizza i costi e definisce i target di margine</li>
     <li>Gestisco il budget di funzione e ne monitoro gli scostamenti rispetto ai valori approvati</li>
     <li>Collaboro con produzione e amministrazione per consuntivazione e quadratura dei dati; individuo anomalie e propongo azioni correttive</li>
-    <li>Coordino un team di 3 persone e seguo gli audit dei clienti del settore lusso</li>
+    <li>Coordino un team di 4 persone e seguo gli audit dei clienti del settore lusso</li>
   </ul>
 </div>
 <div class="exp">
