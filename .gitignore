@@ -32,7 +32,6 @@ MANIFEST
 *.spec
 
 # Streamlit cache
-.streamlit/
 
 # Virtual environments
 venv/
