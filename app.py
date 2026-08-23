@@ -279,6 +279,18 @@ bilanciamento e architettura progettati da zero.</div>
 da treno diretto.</div>
 ''', unsafe_allow_html=True)
 
+# ---------------------------------------------------------------
+# Contatti
+# ---------------------------------------------------------------
+st.markdown('<div class="section-h">Contatti</div>', unsafe_allow_html=True)
+st.markdown('''
+Per proposte di lavoro, discussioni su controllo di gestione, o qualsiasi domanda:
+
+📧 **[andreamilaneschi95@gmail.com](mailto:andreamilaneschi95@gmail.com)**
+
+🔗 **[github.com/andrea-milaneschi](https://github.com/andrea-milaneschi)**
+''')
+
 st.divider()
 st.markdown('CV interattivo costruito con Streamlit — '
             '[codice](https://github.com/andrea-milaneschi/digital-resume) · '
