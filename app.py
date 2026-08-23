@@ -260,10 +260,13 @@ c5, c6 = st.columns(2)
 with c5:
     st.markdown('''<div class="card">
       <h4>Trope Filter <span class="badge badge-side">SIDE PROJECT</span></h4>
-      <div class="problema"><b>Problema:</b> cercare libri e fumetti per dinamiche di trama, non per genere.</div>
-      <div class="soluzione"><b>Soluzione:</b> motore di ricerca a faccette con filtri in AND/NOT, database SQLite
-      progettato da zero e pipeline dati con vincoli di licenza scritti nello schema. Un progetto di data design.</div>
-      <div class="stack">SQLite · Node.js · schema &amp; query design</div>
+      <div class="problema"><b>Problema:</b> cercare libri e fumetti per le dinamiche di trama invece che per
+      genere, e poter <i>escludere</i> quello che non si vuole leggere.</div>
+      <div class="soluzione"><b>Soluzione:</b> prototipo di ricerca a faccette con filtri in AND/NOT, più uno
+      studio di fattibilità sulle fonti dati e sui vincoli di licenza. Un esercizio di data design: prima capire
+      che dati si possono usare, poi costruirli.</div>
+      <div class="stack">Node.js · data design
+      &nbsp;→&nbsp; <a href="https://github.com/andrea-milaneschi/Trope-Filter">codice</a></div>
     </div>''', unsafe_allow_html=True)
 
 # ---------------------------------------------------------------
